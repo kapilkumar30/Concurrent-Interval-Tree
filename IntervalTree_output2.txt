@@ -1,0 +1,948 @@
+90-9-1
+	:num_threads:1	:range:200000	:total_Operations:105086200	:throughput:1.7514366666666665	
+
+ Height of the tree: 24
+	:num_threads:1	:range:200000	:total_Operations:107319500	:throughput:1.7886583333333335	
+
+ Height of the tree: 22
+	:num_threads:1	:range:200000	:total_Operations:106730800	:throughput:1.7788466666666667	
+
+ Height of the tree: 23
+	:num_threads:1	:range:200000	:total_Operations:108043000	:throughput:1.8007166666666667	
+
+ Height of the tree: 24
+	:num_threads:1	:range:200000	:total_Operations:106406500	:throughput:1.7734416666666668	
+
+ Height of the tree: 23
+	:num_threads:2	:range:200000	:total_Operations:196027000	:throughput:3.267116666666667	
+
+ Height of the tree: 22
+	:num_threads:2	:range:200000	:total_Operations:196515900	:throughput:3.2752649999999996	
+
+ Height of the tree: 22
+	:num_threads:2	:range:200000	:total_Operations:195393200	:throughput:3.256553333333333	
+
+ Height of the tree: 24
+	:num_threads:2	:range:200000	:total_Operations:196069600	:throughput:3.2678266666666667	
+
+ Height of the tree: 24
+	:num_threads:2	:range:200000	:total_Operations:197985600	:throughput:3.29976	
+
+ Height of the tree: 23
+	:num_threads:4	:range:200000	:total_Operations:369784900	:throughput:6.163081666666666	
+
+ Height of the tree: 24
+	:num_threads:4	:range:200000	:total_Operations:367857400	:throughput:6.130956666666667	
+
+ Height of the tree: 23
+	:num_threads:4	:range:200000	:total_Operations:371850900	:throughput:6.197515	
+
+ Height of the tree: 22
+	:num_threads:4	:range:200000	:total_Operations:373731900	:throughput:6.228865	
+
+ Height of the tree: 23
+	:num_threads:4	:range:200000	:total_Operations:371424800	:throughput:6.190413333333334	
+
+ Height of the tree: 24
+	:num_threads:8	:range:200000	:total_Operations:661608700	:throughput:11.026811666666667	
+
+ Height of the tree: 23
+	:num_threads:8	:range:200000	:total_Operations:652208300	:throughput:10.870138333333333	
+
+ Height of the tree: 23
+	:num_threads:8	:range:200000	:total_Operations:667114300	:throughput:11.118571666666668	
+
+ Height of the tree: 24
+	:num_threads:8	:range:200000	:total_Operations:655434100	:throughput:10.923901666666666	
+
+ Height of the tree: 23
+	:num_threads:8	:range:200000	:total_Operations:668826500	:throughput:11.147108333333332	
+
+ Height of the tree: 23
+	:num_threads:16	:range:200000	:total_Operations:1204982100	:throughput:20.083035	
+
+ Height of the tree: 23
+	:num_threads:16	:range:200000	:total_Operations:1221162700	:throughput:20.352711666666664	
+
+ Height of the tree: 24
+	:num_threads:16	:range:200000	:total_Operations:1227126600	:throughput:20.452109999999998	
+
+ Height of the tree: 24
+	:num_threads:16	:range:200000	:total_Operations:1203284300	:throughput:20.054738333333333	
+
+ Height of the tree: 24
+	:num_threads:16	:range:200000	:total_Operations:1215028400	:throughput:20.250473333333336	
+
+ Height of the tree: 23
+	:num_threads:32	:range:200000	:total_Operations:2093208800	:throughput:34.886813333333336	
+
+ Height of the tree: 23
+	:num_threads:32	:range:200000	:total_Operations:2048423200	:throughput:34.14038666666667	
+
+ Height of the tree: 22
+	:num_threads:32	:range:200000	:total_Operations:2028813100	:throughput:33.81355166666666	
+
+ Height of the tree: 23
+	:num_threads:32	:range:200000	:total_Operations:2039842800	:throughput:33.99738	
+
+ Height of the tree: 23
+	:num_threads:32	:range:200000	:total_Operations:2078409300	:throughput:34.640155	
+
+ Height of the tree: 24
+	:num_threads:64	:range:200000	:total_Operations:2983042000	:throughput:49.71736666666666	
+
+ Height of the tree: 23
+	:num_threads:64	:range:200000	:total_Operations:2961307600	:throughput:49.35512666666666	
+
+ Height of the tree: 23
+	:num_threads:64	:range:200000	:total_Operations:2870159500	:throughput:47.835991666666665	
+
+ Height of the tree: 23
+	:num_threads:64	:range:200000	:total_Operations:2933083000	:throughput:48.88471666666667	
+
+ Height of the tree: 23
+	:num_threads:64	:range:200000	:total_Operations:2951911600	:throughput:49.198526666666666	
+
+ Height of the tree: 24
+	:num_threads:1	:range:2000000	:total_Operations:69548600	:throughput:1.1591433333333334	
+
+ Height of the tree: 28
+	:num_threads:1	:range:2000000	:total_Operations:69629900	:throughput:1.1604983333333334	
+
+ Height of the tree: 27
+	:num_threads:1	:range:2000000	:total_Operations:70330700	:throughput:1.1721783333333335	
+
+ Height of the tree: 28
+	:num_threads:1	:range:2000000	:total_Operations:68642900	:throughput:1.1440483333333333	
+
+ Height of the tree: 28
+	:num_threads:1	:range:2000000	:total_Operations:69069900	:throughput:1.151165	
+
+ Height of the tree: 28
+	:num_threads:2	:range:2000000	:total_Operations:131928500	:throughput:2.198808333333333	
+
+ Height of the tree: 29
+	:num_threads:2	:range:2000000	:total_Operations:134817200	:throughput:2.2469533333333334	
+
+ Height of the tree: 28
+	:num_threads:2	:range:2000000	:total_Operations:131908800	:throughput:2.19848	
+
+ Height of the tree: 27
+	:num_threads:2	:range:2000000	:total_Operations:132890900	:throughput:2.2148483333333333	
+
+ Height of the tree: 28
+	:num_threads:2	:range:2000000	:total_Operations:132094900	:throughput:2.2015816666666663	
+
+ Height of the tree: 27
+	:num_threads:4	:range:2000000	:total_Operations:243721000	:throughput:4.0620166666666675	
+
+ Height of the tree: 29
+	:num_threads:4	:range:2000000	:total_Operations:243226300	:throughput:4.053771666666667	
+
+ Height of the tree: 28
+	:num_threads:4	:range:2000000	:total_Operations:246416500	:throughput:4.106941666666667	
+
+ Height of the tree: 28
+	:num_threads:4	:range:2000000	:total_Operations:242700200	:throughput:4.045003333333334	
+
+ Height of the tree: 27
+	:num_threads:4	:range:2000000	:total_Operations:242384900	:throughput:4.039748333333334	
+
+ Height of the tree: 28
+	:num_threads:8	:range:2000000	:total_Operations:410455400	:throughput:6.8409233333333335	
+
+ Height of the tree: 29
+	:num_threads:8	:range:2000000	:total_Operations:422905100	:throughput:7.048418333333333	
+
+ Height of the tree: 29
+	:num_threads:8	:range:2000000	:total_Operations:420681000	:throughput:7.01135	
+
+ Height of the tree: 28
+	:num_threads:8	:range:2000000	:total_Operations:408836600	:throughput:6.8139433333333335	
+
+ Height of the tree: 29
+	:num_threads:8	:range:2000000	:total_Operations:421548700	:throughput:7.025811666666667	
+
+ Height of the tree: 28
+	:num_threads:16	:range:2000000	:total_Operations:735042900	:throughput:12.250715000000001	
+
+ Height of the tree: 28
+	:num_threads:16	:range:2000000	:total_Operations:747019100	:throughput:12.450318333333334	
+
+ Height of the tree: 29
+	:num_threads:16	:range:2000000	:total_Operations:741764300	:throughput:12.362738333333333	
+
+ Height of the tree: 27
+	:num_threads:16	:range:2000000	:total_Operations:747603700	:throughput:12.460061666666666	
+
+ Height of the tree: 28
+	:num_threads:16	:range:2000000	:total_Operations:743476500	:throughput:12.391275	
+
+ Height of the tree: 27
+	:num_threads:32	:range:2000000	:total_Operations:1291654200	:throughput:21.52757	
+
+ Height of the tree: 28
+	:num_threads:32	:range:2000000	:total_Operations:1319290700	:throughput:21.988178333333334	
+
+ Height of the tree: 27
+	:num_threads:32	:range:2000000	:total_Operations:1308151000	:throughput:21.802516666666666	
+
+ Height of the tree: 28
+	:num_threads:32	:range:2000000	:total_Operations:1303309200	:throughput:21.72182	
+
+ Height of the tree: 27
+	:num_threads:32	:range:2000000	:total_Operations:1311667400	:throughput:21.86112333333333	
+
+ Height of the tree: 28
+	:num_threads:64	:range:2000000	:total_Operations:2031407300	:throughput:33.856788333333334	
+
+ Height of the tree: 28
+	:num_threads:64	:range:2000000	:total_Operations:2026921100	:throughput:33.78201833333333	
+
+ Height of the tree: 27
+	:num_threads:64	:range:2000000	:total_Operations:2043031000	:throughput:34.05051666666667	
+
+ Height of the tree: 28
+	:num_threads:64	:range:2000000	:total_Operations:2053288100	:throughput:34.221468333333334	
+
+ Height of the tree: 28
+	:num_threads:64	:range:2000000	:total_Operations:2041293200	:throughput:34.02155333333334	
+
+ Height of the tree: 29
+	:num_threads:1	:range:20000000	:total_Operations:37859300	:throughput:0.6309883333333334	
+
+ Height of the tree: 32
+	:num_threads:1	:range:20000000	:total_Operations:40405500	:throughput:0.6734249999999999	
+
+ Height of the tree: 32
+	:num_threads:1	:range:20000000	:total_Operations:39196800	:throughput:0.65328	
+
+ Height of the tree: 32
+	:num_threads:1	:range:20000000	:total_Operations:39648600	:throughput:0.66081	
+
+ Height of the tree: 32
+	:num_threads:1	:range:20000000	:total_Operations:40024900	:throughput:0.6670816666666667	
+
+ Height of the tree: 33
+	:num_threads:2	:range:20000000	:total_Operations:75261400	:throughput:1.2543566666666666	
+
+ Height of the tree: 33
+	:num_threads:2	:range:20000000	:total_Operations:78366200	:throughput:1.3061033333333332	
+
+ Height of the tree: 33
+	:num_threads:2	:range:20000000	:total_Operations:78679200	:throughput:1.31132	
+
+ Height of the tree: 32
+	:num_threads:2	:range:20000000	:total_Operations:77981900	:throughput:1.2996983333333334	
+
+ Height of the tree: 32
+	:num_threads:2	:range:20000000	:total_Operations:77864600	:throughput:1.2977433333333332	
+
+ Height of the tree: 32
+	:num_threads:4	:range:20000000	:total_Operations:137033000	:throughput:2.2838833333333333	
+
+ Height of the tree: 32
+	:num_threads:4	:range:20000000	:total_Operations:132354000	:throughput:2.2058999999999997	
+
+ Height of the tree: 33
+	:num_threads:4	:range:20000000	:total_Operations:135286800	:throughput:2.2547800000000002	
+
+ Height of the tree: 33
+	:num_threads:4	:range:20000000	:total_Operations:133369300	:throughput:2.2228216666666665	
+
+ Height of the tree: 32
+	:num_threads:4	:range:20000000	:total_Operations:132002700	:throughput:2.200045	
+
+ Height of the tree: 33
+	:num_threads:8	:range:20000000	:total_Operations:258646500	:throughput:4.3107750000000005	
+
+ Height of the tree: 33
+	:num_threads:8	:range:20000000	:total_Operations:261500900	:throughput:4.358348333333334	
+
+ Height of the tree: 34
+	:num_threads:8	:range:20000000	:total_Operations:254802500	:throughput:4.246708333333333	
+
+ Height of the tree: 33
+	:num_threads:8	:range:20000000	:total_Operations:255557800	:throughput:4.259296666666667	
+
+ Height of the tree: 32
+	:num_threads:8	:range:20000000	:total_Operations:258893900	:throughput:4.314898333333334	
+
+ Height of the tree: 34
+	:num_threads:16	:range:20000000	:total_Operations:506421100	:throughput:8.440351666666666	
+
+ Height of the tree: 33
+	:num_threads:16	:range:20000000	:total_Operations:500069100	:throughput:8.334485	
+
+ Height of the tree: 32
+	:num_threads:16	:range:20000000	:total_Operations:501252600	:throughput:8.35421	
+
+ Height of the tree: 33
+	:num_threads:16	:range:20000000	:total_Operations:472451200	:throughput:7.874186666666667	
+
+ Height of the tree: 33
+	:num_threads:16	:range:20000000	:total_Operations:501489100	:throughput:8.358151666666668	
+
+ Height of the tree: 33
+	:num_threads:32	:range:20000000	:total_Operations:918683500	:throughput:15.311391666666667	
+
+ Height of the tree: 33
+	:num_threads:32	:range:20000000	:total_Operations:910094200	:throughput:15.168236666666667	
+
+ Height of the tree: 33
+	:num_threads:32	:range:20000000	:total_Operations:916808500	:throughput:15.280141666666667	
+
+ Height of the tree: 32
+	:num_threads:32	:range:20000000	:total_Operations:919956900	:throughput:15.332615	
+
+ Height of the tree: 33
+	:num_threads:32	:range:20000000	:total_Operations:919422800	:throughput:15.323713333333334	
+
+ Height of the tree: 32
+	:num_threads:64	:range:20000000	:total_Operations:1454335300	:throughput:24.238921666666666	
+
+ Height of the tree: 33
+	:num_threads:64	:range:20000000	:total_Operations:1430198700	:throughput:23.836645	
+
+ Height of the tree: 34
+	:num_threads:64	:range:20000000	:total_Operations:1452071200	:throughput:24.201186666666665	
+
+ Height of the tree: 34
+	:num_threads:64	:range:20000000	:total_Operations:1413570800	:throughput:23.559513333333335	
+
+ Height of the tree: 33
+	:num_threads:64	:range:20000000	:total_Operations:1439581700	:throughput:23.99302833333333	
+
+ Height of the tree: 33
+70-20-10
+	:num_threads:1	:range:200000	:total_Operations:88932700	:throughput:1.4822116666666667	
+
+ Height of the tree: 23
+	:num_threads:1	:range:200000	:total_Operations:87990800	:throughput:1.4665133333333333	
+
+ Height of the tree: 23
+	:num_threads:1	:range:200000	:total_Operations:89008600	:throughput:1.4834766666666666	
+
+ Height of the tree: 23
+	:num_threads:1	:range:200000	:total_Operations:88707600	:throughput:1.47846	
+
+ Height of the tree: 24
+	:num_threads:1	:range:200000	:total_Operations:87813600	:throughput:1.46356	
+
+ Height of the tree: 23
+	:num_threads:2	:range:200000	:total_Operations:161819700	:throughput:2.6969950000000003	
+
+ Height of the tree: 24
+	:num_threads:2	:range:200000	:total_Operations:164880300	:throughput:2.748005	
+
+ Height of the tree: 23
+	:num_threads:2	:range:200000	:total_Operations:162873000	:throughput:2.71455	
+
+ Height of the tree: 24
+	:num_threads:2	:range:200000	:total_Operations:165401300	:throughput:2.7566883333333334	
+
+ Height of the tree: 22
+	:num_threads:2	:range:200000	:total_Operations:162640300	:throughput:2.710671666666667	
+
+ Height of the tree: 23
+	:num_threads:4	:range:200000	:total_Operations:281301500	:throughput:4.688358333333333	
+
+ Height of the tree: 23
+	:num_threads:4	:range:200000	:total_Operations:274617100	:throughput:4.576951666666666	
+
+ Height of the tree: 23
+	:num_threads:4	:range:200000	:total_Operations:307357100	:throughput:5.122618333333333	
+
+ Height of the tree: 23
+	:num_threads:4	:range:200000	:total_Operations:307460000	:throughput:5.124333333333333	
+
+ Height of the tree: 22
+	:num_threads:4	:range:200000	:total_Operations:308220500	:throughput:5.137008333333333	
+
+ Height of the tree: 23
+	:num_threads:8	:range:200000	:total_Operations:502966000	:throughput:8.382766666666667	
+
+ Height of the tree: 23
+	:num_threads:8	:range:200000	:total_Operations:522969700	:throughput:8.716161666666666	
+
+ Height of the tree: 23
+	:num_threads:8	:range:200000	:total_Operations:517108500	:throughput:8.618475	
+
+ Height of the tree: 23
+	:num_threads:8	:range:200000	:total_Operations:536813500	:throughput:8.946891666666666	
+
+ Height of the tree: 23
+	:num_threads:8	:range:200000	:total_Operations:517899700	:throughput:8.631661666666666	
+
+ Height of the tree: 23
+	:num_threads:16	:range:200000	:total_Operations:895428800	:throughput:14.923813333333332	
+
+ Height of the tree: 24
+	:num_threads:16	:range:200000	:total_Operations:879212100	:throughput:14.653535	
+
+ Height of the tree: 24
+	:num_threads:16	:range:200000	:total_Operations:890148800	:throughput:14.835813333333332	
+
+ Height of the tree: 23
+	:num_threads:16	:range:200000	:total_Operations:906548200	:throughput:15.109136666666666	
+
+ Height of the tree: 23
+	:num_threads:16	:range:200000	:total_Operations:905046400	:throughput:15.084106666666667	
+
+ Height of the tree: 23
+	:num_threads:32	:range:200000	:total_Operations:1455439100	:throughput:24.257318333333334	
+
+ Height of the tree: 24
+	:num_threads:32	:range:200000	:total_Operations:1501017100	:throughput:25.016951666666664	
+
+ Height of the tree: 23
+	:num_threads:32	:range:200000	:total_Operations:1482624000	:throughput:24.7104	
+
+ Height of the tree: 23
+	:num_threads:32	:range:200000	:total_Operations:1504007600	:throughput:25.066793333333333	
+
+ Height of the tree: 22
+	:num_threads:32	:range:200000	:total_Operations:1494757600	:throughput:24.912626666666668	
+
+ Height of the tree: 23
+	:num_threads:64	:range:200000	:total_Operations:1726609200	:throughput:28.77682	
+
+ Height of the tree: 23
+	:num_threads:64	:range:200000	:total_Operations:1630754800	:throughput:27.179246666666668	
+
+ Height of the tree: 24
+	:num_threads:64	:range:200000	:total_Operations:1698656100	:throughput:28.310935	
+
+ Height of the tree: 22
+	:num_threads:64	:range:200000	:total_Operations:1736742200	:throughput:28.945703333333334	
+
+ Height of the tree: 23
+	:num_threads:64	:range:200000	:total_Operations:1683351600	:throughput:28.05586	
+
+ Height of the tree: 22
+	:num_threads:1	:range:2000000	:total_Operations:59794100	:throughput:0.9965683333333334	
+
+ Height of the tree: 28
+	:num_threads:1	:range:2000000	:total_Operations:60475500	:throughput:1.007925	
+
+ Height of the tree: 28
+	:num_threads:1	:range:2000000	:total_Operations:59973100	:throughput:0.9995516666666667	
+
+ Height of the tree: 27
+	:num_threads:1	:range:2000000	:total_Operations:59840400	:throughput:0.99734	
+
+ Height of the tree: 30
+	:num_threads:1	:range:2000000	:total_Operations:61275500	:throughput:1.0212583333333334	
+
+ Height of the tree: 27
+	:num_threads:2	:range:2000000	:total_Operations:110898800	:throughput:1.8483133333333333	
+
+ Height of the tree: 28
+	:num_threads:2	:range:2000000	:total_Operations:113233400	:throughput:1.8872233333333333	
+
+ Height of the tree: 28
+	:num_threads:2	:range:2000000	:total_Operations:109838800	:throughput:1.8306466666666668	
+
+ Height of the tree: 28
+	:num_threads:2	:range:2000000	:total_Operations:111677500	:throughput:1.8612916666666668	
+
+ Height of the tree: 27
+	:num_threads:2	:range:2000000	:total_Operations:112535800	:throughput:1.8755966666666668	
+
+ Height of the tree: 29
+	:num_threads:4	:range:2000000	:total_Operations:197892200	:throughput:3.298203333333333	
+
+ Height of the tree: 29
+	:num_threads:4	:range:2000000	:total_Operations:209427300	:throughput:3.490455	
+
+ Height of the tree: 27
+	:num_threads:4	:range:2000000	:total_Operations:205492800	:throughput:3.42488	
+
+ Height of the tree: 27
+	:num_threads:4	:range:2000000	:total_Operations:206102600	:throughput:3.4350433333333332	
+
+ Height of the tree: 28
+	:num_threads:4	:range:2000000	:total_Operations:198618600	:throughput:3.31031	
+
+ Height of the tree: 28
+	:num_threads:8	:range:2000000	:total_Operations:328229900	:throughput:5.470498333333333	
+
+ Height of the tree: 27
+	:num_threads:8	:range:2000000	:total_Operations:341302500	:throughput:5.688375	
+
+ Height of the tree: 28
+	:num_threads:8	:range:2000000	:total_Operations:345874100	:throughput:5.764568333333333	
+
+ Height of the tree: 27
+	:num_threads:8	:range:2000000	:total_Operations:342127300	:throughput:5.702121666666667	
+
+ Height of the tree: 28
+	:num_threads:8	:range:2000000	:total_Operations:337284300	:throughput:5.621405	
+
+ Height of the tree: 28
+	:num_threads:16	:range:2000000	:total_Operations:600881700	:throughput:10.014695	
+
+ Height of the tree: 29
+	:num_threads:16	:range:2000000	:total_Operations:610296900	:throughput:10.171615000000001	
+
+ Height of the tree: 28
+	:num_threads:16	:range:2000000	:total_Operations:602657700	:throughput:10.044295	
+
+ Height of the tree: 28
+	:num_threads:16	:range:2000000	:total_Operations:593552200	:throughput:9.892536666666667	
+
+ Height of the tree: 29
+	:num_threads:16	:range:2000000	:total_Operations:611205700	:throughput:10.186761666666667	
+
+ Height of the tree: 28
+	:num_threads:32	:range:2000000	:total_Operations:1025547100	:throughput:17.09245166666667	
+
+ Height of the tree: 27
+	:num_threads:32	:range:2000000	:total_Operations:1011582600	:throughput:16.85971	
+
+ Height of the tree: 28
+	:num_threads:32	:range:2000000	:total_Operations:1007756900	:throughput:16.795948333333335	
+
+ Height of the tree: 28
+	:num_threads:32	:range:2000000	:total_Operations:1014339200	:throughput:16.905653333333333	
+
+ Height of the tree: 28
+	:num_threads:32	:range:2000000	:total_Operations:1018942400	:throughput:16.98237333333333	
+
+ Height of the tree: 29
+	:num_threads:64	:range:2000000	:total_Operations:1339629200	:throughput:22.32715333333333	
+
+ Height of the tree: 28
+	:num_threads:64	:range:2000000	:total_Operations:1374796200	:throughput:22.91327	
+
+ Height of the tree: 27
+	:num_threads:64	:range:2000000	:total_Operations:1310379100	:throughput:21.83965166666667	
+
+ Height of the tree: 27
+	:num_threads:64	:range:2000000	:total_Operations:1338251500	:throughput:22.304191666666668	
+
+ Height of the tree: 28
+	:num_threads:64	:range:2000000	:total_Operations:1370447600	:throughput:22.840793333333334	
+
+ Height of the tree: 28
+	:num_threads:1	:range:20000000	:total_Operations:32048800	:throughput:0.5341466666666667	
+
+ Height of the tree: 31
+	:num_threads:1	:range:20000000	:total_Operations:33106600	:throughput:0.5517766666666667	
+
+ Height of the tree: 32
+	:num_threads:1	:range:20000000	:total_Operations:28206800	:throughput:0.4701133333333333	
+
+ Height of the tree: 32
+	:num_threads:1	:range:20000000	:total_Operations:31370300	:throughput:0.5228383333333333	
+
+ Height of the tree: 32
+	:num_threads:1	:range:20000000	:total_Operations:29145200	:throughput:0.4857533333333333	
+
+ Height of the tree: 32
+	:num_threads:2	:range:20000000	:total_Operations:55305900	:throughput:0.921765	
+
+ Height of the tree: 33
+	:num_threads:2	:range:20000000	:total_Operations:53431900	:throughput:0.8905316666666667	
+
+ Height of the tree: 33
+	:num_threads:2	:range:20000000	:total_Operations:65376100	:throughput:1.0896016666666666	
+
+ Height of the tree: 32
+	:num_threads:2	:range:20000000	:total_Operations:55183600	:throughput:0.9197266666666667	
+
+ Height of the tree: 32
+	:num_threads:2	:range:20000000	:total_Operations:54933600	:throughput:0.91556	
+
+ Height of the tree: 32
+	:num_threads:4	:range:20000000	:total_Operations:110491600	:throughput:1.8415266666666668	
+
+ Height of the tree: 32
+	:num_threads:4	:range:20000000	:total_Operations:111090900	:throughput:1.851515	
+
+ Height of the tree: 32
+	:num_threads:4	:range:20000000	:total_Operations:104534900	:throughput:1.7422483333333334	
+
+ Height of the tree: 33
+	:num_threads:4	:range:20000000	:total_Operations:122806300	:throughput:2.0467716666666664	
+
+ Height of the tree: 33
+	:num_threads:4	:range:20000000	:total_Operations:110030200	:throughput:1.8338366666666668	
+
+ Height of the tree: 32
+	:num_threads:8	:range:20000000	:total_Operations:221269400	:throughput:3.6878233333333332	
+
+ Height of the tree: 33
+	:num_threads:8	:range:20000000	:total_Operations:203560700	:throughput:3.3926783333333335	
+
+ Height of the tree: 33
+	:num_threads:8	:range:20000000	:total_Operations:212159700	:throughput:3.535995	
+
+ Height of the tree: 32
+	:num_threads:8	:range:20000000	:total_Operations:209584000	:throughput:3.4930666666666665	
+
+ Height of the tree: 33
+	:num_threads:8	:range:20000000	:total_Operations:212601400	:throughput:3.543356666666667	
+
+ Height of the tree: 34
+	:num_threads:16	:range:20000000	:total_Operations:408836000	:throughput:6.813933333333334	
+
+ Height of the tree: 33
+	:num_threads:16	:range:20000000	:total_Operations:410732600	:throughput:6.8455433333333335	
+
+ Height of the tree: 33
+	:num_threads:16	:range:20000000	:total_Operations:348947000	:throughput:5.815783333333334	
+
+ Height of the tree: 33
+	:num_threads:16	:range:20000000	:total_Operations:399639800	:throughput:6.660663333333333	
+
+ Height of the tree: 33
+	:num_threads:16	:range:20000000	:total_Operations:407882200	:throughput:6.7980366666666665	
+
+ Height of the tree: 32
+	:num_threads:32	:range:20000000	:total_Operations:573781300	:throughput:9.563021666666666	
+
+ Height of the tree: 33
+	:num_threads:32	:range:20000000	:total_Operations:652963800	:throughput:10.88273	
+
+ Height of the tree: 33
+	:num_threads:32	:range:20000000	:total_Operations:685628900	:throughput:11.427148333333333	
+
+ Height of the tree: 33
+	:num_threads:32	:range:20000000	:total_Operations:680363600	:throughput:11.339393333333334	
+
+ Height of the tree: 33
+	:num_threads:32	:range:20000000	:total_Operations:679933500	:throughput:11.332225	
+
+ Height of the tree: 33
+	:num_threads:64	:range:20000000	:total_Operations:776734800	:throughput:12.94558	
+
+ Height of the tree: 33
+	:num_threads:64	:range:20000000	:total_Operations:786939700	:throughput:13.115661666666668	
+
+ Height of the tree: 33
+	:num_threads:64	:range:20000000	:total_Operations:814439400	:throughput:13.573989999999998	
+
+ Height of the tree: 33
+	:num_threads:64	:range:20000000	:total_Operations:860459800	:throughput:14.340996666666666	
+
+ Height of the tree: 33
+	:num_threads:64	:range:20000000	:total_Operations:848664500	:throughput:14.144408333333335	
+
+ Height of the tree: 33
+50-25-25
+	:num_threads:1	:range:200000	:total_Operations:73836100	:throughput:1.2306016666666668	
+
+ Height of the tree: 25
+	:num_threads:1	:range:200000	:total_Operations:80306500	:throughput:1.3384416666666668	
+
+ Height of the tree: 23
+	:num_threads:1	:range:200000	:total_Operations:80887700	:throughput:1.3481283333333332	
+
+ Height of the tree: 23
+	:num_threads:1	:range:200000	:total_Operations:80988600	:throughput:1.34981	
+
+ Height of the tree: 23
+	:num_threads:1	:range:200000	:total_Operations:80052900	:throughput:1.334215	
+
+ Height of the tree: 23
+	:num_threads:2	:range:200000	:total_Operations:150523900	:throughput:2.5087316666666664	
+
+ Height of the tree: 24
+	:num_threads:2	:range:200000	:total_Operations:148805300	:throughput:2.4800883333333332	
+
+ Height of the tree: 23
+	:num_threads:2	:range:200000	:total_Operations:149479500	:throughput:2.491325	
+
+ Height of the tree: 23
+	:num_threads:2	:range:200000	:total_Operations:150897900	:throughput:2.514965	
+
+ Height of the tree: 23
+	:num_threads:2	:range:200000	:total_Operations:150382900	:throughput:2.5063816666666665	
+
+ Height of the tree: 22
+	:num_threads:4	:range:200000	:total_Operations:283668300	:throughput:4.727805	
+
+ Height of the tree: 23
+	:num_threads:4	:range:200000	:total_Operations:255449700	:throughput:4.2574950000000005	
+
+ Height of the tree: 24
+	:num_threads:4	:range:200000	:total_Operations:259520500	:throughput:4.3253416666666675	
+
+ Height of the tree: 24
+	:num_threads:4	:range:200000	:total_Operations:256697200	:throughput:4.278286666666666	
+
+ Height of the tree: 23
+	:num_threads:4	:range:200000	:total_Operations:260611100	:throughput:4.343518333333333	
+
+ Height of the tree: 22
+	:num_threads:8	:range:200000	:total_Operations:464734800	:throughput:7.74558	
+
+ Height of the tree: 23
+	:num_threads:8	:range:200000	:total_Operations:466830400	:throughput:7.780506666666667	
+
+ Height of the tree: 24
+	:num_threads:8	:range:200000	:total_Operations:467295900	:throughput:7.788265	
+
+ Height of the tree: 23
+	:num_threads:8	:range:200000	:total_Operations:469386400	:throughput:7.823106666666666	
+
+ Height of the tree: 22
+	:num_threads:8	:range:200000	:total_Operations:472085900	:throughput:7.868098333333333	
+
+ Height of the tree: 23
+	:num_threads:16	:range:200000	:total_Operations:771110900	:throughput:12.851848333333335	
+
+ Height of the tree: 24
+	:num_threads:16	:range:200000	:total_Operations:793564900	:throughput:13.226081666666667	
+
+ Height of the tree: 23
+	:num_threads:16	:range:200000	:total_Operations:774310200	:throughput:12.90517	
+
+ Height of the tree: 24
+	:num_threads:16	:range:200000	:total_Operations:832071600	:throughput:13.867859999999999	
+
+ Height of the tree: 24
+	:num_threads:16	:range:200000	:total_Operations:777619200	:throughput:12.96032	
+
+ Height of the tree: 22
+	:num_threads:32	:range:200000	:total_Operations:1217696900	:throughput:20.294948333333334	
+
+ Height of the tree: 23
+	:num_threads:32	:range:200000	:total_Operations:1236773500	:throughput:20.612891666666666	
+
+ Height of the tree: 23
+	:num_threads:32	:range:200000	:total_Operations:1252801000	:throughput:20.880016666666666	
+
+ Height of the tree: 24
+	:num_threads:32	:range:200000	:total_Operations:1249899100	:throughput:20.831651666666666	
+
+ Height of the tree: 22
+	:num_threads:32	:range:200000	:total_Operations:1229325700	:throughput:20.48876166666667	
+
+ Height of the tree: 23
+	:num_threads:64	:range:200000	:total_Operations:1395395000	:throughput:23.256583333333335	
+
+ Height of the tree: 23
+	:num_threads:64	:range:200000	:total_Operations:1369175000	:throughput:22.819583333333334	
+
+ Height of the tree: 23
+	:num_threads:64	:range:200000	:total_Operations:1381982300	:throughput:23.03303833333333	
+
+ Height of the tree: 23
+	:num_threads:64	:range:200000	:total_Operations:1397886400	:throughput:23.298106666666666	
+
+ Height of the tree: 23
+	:num_threads:64	:range:200000	:total_Operations:1413624900	:throughput:23.560415000000003	
+
+ Height of the tree: 24
+	:num_threads:1	:range:2000000	:total_Operations:56260200	:throughput:0.93767	
+
+ Height of the tree: 29
+	:num_threads:1	:range:2000000	:total_Operations:56891100	:throughput:0.9481850000000001	
+
+ Height of the tree: 29
+	:num_threads:1	:range:2000000	:total_Operations:57305600	:throughput:0.9550933333333333	
+
+ Height of the tree: 28
+	:num_threads:1	:range:2000000	:total_Operations:56844300	:throughput:0.947405	
+
+ Height of the tree: 28
+	:num_threads:1	:range:2000000	:total_Operations:56935000	:throughput:0.9489166666666667	
+
+ Height of the tree: 28
+	:num_threads:2	:range:2000000	:total_Operations:98986500	:throughput:1.649775	
+
+ Height of the tree: 28
+	:num_threads:2	:range:2000000	:total_Operations:104260200	:throughput:1.73767	
+
+ Height of the tree: 29
+	:num_threads:2	:range:2000000	:total_Operations:103849300	:throughput:1.7308216666666667	
+
+ Height of the tree: 28
+	:num_threads:2	:range:2000000	:total_Operations:104623100	:throughput:1.7437183333333335	
+
+ Height of the tree: 28
+	:num_threads:2	:range:2000000	:total_Operations:103137300	:throughput:1.718955	
+
+ Height of the tree: 29
+	:num_threads:4	:range:2000000	:total_Operations:177083100	:throughput:2.951385	
+
+ Height of the tree: 27
+	:num_threads:4	:range:2000000	:total_Operations:190039000	:throughput:3.167316666666667	
+
+ Height of the tree: 28
+	:num_threads:4	:range:2000000	:total_Operations:189235800	:throughput:3.15393	
+
+ Height of the tree: 28
+	:num_threads:4	:range:2000000	:total_Operations:184750400	:throughput:3.0791733333333333	
+
+ Height of the tree: 27
+	:num_threads:4	:range:2000000	:total_Operations:185385900	:throughput:3.089765	
+
+ Height of the tree: 28
+	:num_threads:8	:range:2000000	:total_Operations:317452600	:throughput:5.290876666666667	
+
+ Height of the tree: 28
+	:num_threads:8	:range:2000000	:total_Operations:309683300	:throughput:5.161388333333333	
+
+ Height of the tree: 28
+	:num_threads:8	:range:2000000	:total_Operations:316433800	:throughput:5.2738966666666665	
+
+ Height of the tree: 30
+	:num_threads:8	:range:2000000	:total_Operations:325405300	:throughput:5.423421666666667	
+
+ Height of the tree: 29
+	:num_threads:8	:range:2000000	:total_Operations:325140900	:throughput:5.419015	
+
+ Height of the tree: 28
+	:num_threads:16	:range:2000000	:total_Operations:568801000	:throughput:9.480016666666668	
+
+ Height of the tree: 27
+	:num_threads:16	:range:2000000	:total_Operations:539186200	:throughput:8.986436666666666	
+
+ Height of the tree: 28
+	:num_threads:16	:range:2000000	:total_Operations:551045400	:throughput:9.184090000000001	
+
+ Height of the tree: 29
+	:num_threads:16	:range:2000000	:total_Operations:567250400	:throughput:9.454173333333333	
+
+ Height of the tree: 28
+	:num_threads:16	:range:2000000	:total_Operations:566270600	:throughput:9.437843333333333	
+
+ Height of the tree: 29
+	:num_threads:32	:range:2000000	:total_Operations:925152500	:throughput:15.419208333333334	
+
+ Height of the tree: 28
+	:num_threads:32	:range:2000000	:total_Operations:863755800	:throughput:14.39593	
+
+ Height of the tree: 29
+	:num_threads:32	:range:2000000	:total_Operations:926540800	:throughput:15.442346666666667	
+
+ Height of the tree: 28
+	:num_threads:32	:range:2000000	:total_Operations:897546500	:throughput:14.959108333333333	
+
+ Height of the tree: 28
+	:num_threads:32	:range:2000000	:total_Operations:922533300	:throughput:15.375555	
+
+ Height of the tree: 28
+	:num_threads:64	:range:2000000	:total_Operations:1187114900	:throughput:19.785248333333335	
+
+ Height of the tree: 28
+	:num_threads:64	:range:2000000	:total_Operations:1134629300	:throughput:18.910488333333333	
+
+ Height of the tree: 30
+	:num_threads:64	:range:2000000	:total_Operations:1190187500	:throughput:19.836458333333333	
+
+ Height of the tree: 29
+	:num_threads:64	:range:2000000	:total_Operations:1145558500	:throughput:19.092641666666665	
+
+ Height of the tree: 28
+	:num_threads:64	:range:2000000	:total_Operations:1195918500	:throughput:19.931975	
+
+ Height of the tree: 28
+	:num_threads:1	:range:20000000	:total_Operations:29747400	:throughput:0.49578999999999995	
+
+ Height of the tree: 32
+	:num_threads:1	:range:20000000	:total_Operations:30458600	:throughput:0.5076433333333333	
+
+ Height of the tree: 33
+	:num_threads:1	:range:20000000	:total_Operations:29283500	:throughput:0.48805833333333337	
+
+ Height of the tree: 32
+	:num_threads:1	:range:20000000	:total_Operations:30340600	:throughput:0.5056766666666667	
+
+ Height of the tree: 32
+	:num_threads:1	:range:20000000	:total_Operations:29933200	:throughput:0.4988866666666667	
+
+ Height of the tree: 35
+	:num_threads:2	:range:20000000	:total_Operations:59450100	:throughput:0.990835	
+
+ Height of the tree: 32
+	:num_threads:2	:range:20000000	:total_Operations:60638400	:throughput:1.01064	
+
+ Height of the tree: 33
+	:num_threads:2	:range:20000000	:total_Operations:50924800	:throughput:0.8487466666666666	
+
+ Height of the tree: 33
+	:num_threads:2	:range:20000000	:total_Operations:58845700	:throughput:0.9807616666666666	
+
+ Height of the tree: 32
+	:num_threads:2	:range:20000000	:total_Operations:52902300	:throughput:0.881705	
+
+ Height of the tree: 33
+	:num_threads:4	:range:20000000	:total_Operations:101044600	:throughput:1.6840766666666667	
+
+ Height of the tree: 34
+	:num_threads:4	:range:20000000	:total_Operations:98001200	:throughput:1.6333533333333332	
+
+ Height of the tree: 33
+	:num_threads:4	:range:20000000	:total_Operations:101932100	:throughput:1.6988683333333332	
+
+ Height of the tree: 33
+	:num_threads:4	:range:20000000	:total_Operations:98853900	:throughput:1.647565	
+
+ Height of the tree: 33
+	:num_threads:4	:range:20000000	:total_Operations:115838900	:throughput:1.9306483333333333	
+
+ Height of the tree: 33
+	:num_threads:8	:range:20000000	:total_Operations:208123800	:throughput:3.4687300000000003	
+
+ Height of the tree: 32
+	:num_threads:8	:range:20000000	:total_Operations:199316500	:throughput:3.321941666666667	
+
+ Height of the tree: 32
+	:num_threads:8	:range:20000000	:total_Operations:204937100	:throughput:3.415618333333333	
+
+ Height of the tree: 33
+	:num_threads:8	:range:20000000	:total_Operations:205006300	:throughput:3.4167716666666665	
+
+ Height of the tree: 34
+	:num_threads:8	:range:20000000	:total_Operations:194177500	:throughput:3.236291666666667	
+
+ Height of the tree: 33
+	:num_threads:16	:range:20000000	:total_Operations:384977800	:throughput:6.416296666666667	
+
+ Height of the tree: 33
+	:num_threads:16	:range:20000000	:total_Operations:366370500	:throughput:6.106175	
+
+ Height of the tree: 33
+	:num_threads:16	:range:20000000	:total_Operations:362684400	:throughput:6.04474	
+
+ Height of the tree: 33
+	:num_threads:16	:range:20000000	:total_Operations:386884200	:throughput:6.44807	
+
+ Height of the tree: 32
+	:num_threads:16	:range:20000000	:total_Operations:375327400	:throughput:6.255456666666666	
+
+ Height of the tree: 34
+	:num_threads:32	:range:20000000	:total_Operations:598546500	:throughput:9.975774999999999	
+
+ Height of the tree: 33
+	:num_threads:32	:range:20000000	:total_Operations:621457500	:throughput:10.357625	
+
+ Height of the tree: 33
+	:num_threads:32	:range:20000000	:total_Operations:604883300	:throughput:10.081388333333333	
+
+ Height of the tree: 34
+	:num_threads:32	:range:20000000	:total_Operations:631875200	:throughput:10.531253333333334	
+
+ Height of the tree: 32
+	:num_threads:32	:range:20000000	:total_Operations:677751100	:throughput:11.295851666666668	
+
+ Height of the tree: 33
+	:num_threads:64	:range:20000000	:total_Operations:690713000	:throughput:11.511883333333333	
+
+ Height of the tree: 33
+	:num_threads:64	:range:20000000	:total_Operations:721683700	:throughput:12.028061666666666	
+
+ Height of the tree: 33
+	:num_threads:64	:range:20000000	:total_Operations:739262800	:throughput:12.321046666666668	
+
+ Height of the tree: 34
+	:num_threads:64	:range:20000000	:total_Operations:702925600	:throughput:11.715426666666668	
+
+ Height of the tree: 33
+	:num_threads:64	:range:20000000	:total_Operations:738986500	:throughput:12.316441666666668	
+
+ Height of the tree: 33
